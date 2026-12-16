@@ -1,4 +1,4 @@
-﻿# Push tv\theme\config.json (and an optional wallpaper.jpg next to it) to the launcher and restart it.
+# Push tv\theme\config.json (and an optional wallpaper.jpg next to it) to the launcher and restart it.
 # The launcher reads config.json as an overlay over its built-in config.xml; no rebuild is needed.
 # `am force-stop` also switches the Home helper off, so this script enables it again.
 #

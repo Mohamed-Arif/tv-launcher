@@ -1,4 +1,4 @@
-﻿# Packages disabled with `pm disable-user --user 0` on the Croma 2K NSTV (Skyworth, Google TV, Android 14).
+# Packages disabled with `pm disable-user --user 0` on the Croma 2K NSTV (Skyworth, Google TV, Android 14).
 # Nothing was uninstalled. restore.ps1 re-enables every line below.
 com.smartdevice.recommendation
 com.smartdevice.recordactivation

@@ -1,4 +1,4 @@
-﻿# tv-launcher
+# tv-launcher
 
 A clean, Apple TV style home screen for an Android TV, plus the notes and scripts from setting it up on
 one set: a **Croma 2K NSTV** (made by Skyworth, Google TV, Android 14, 1280x720, about 1.4 GB of RAM).

@@ -1,4 +1,4 @@
-﻿# Undo what was done to the TV: re-enable the disabled packages, switch the Home helper off and,
+# Undo what was done to the TV: re-enable the disabled packages, switch the Home helper off and,
 # with -RemoveLauncher, uninstall the launcher. Needs `adb` on PATH and USB/network debugging on the TV.
 #
 # Usage: .\tv\scripts\restore.ps1 -TvHost <tv ip> [-RemoveLauncher]
@@ -10,7 +10,7 @@ $ErrorActionPreference = 'Stop'
 $target = "${TvHost}:5555"
 & adb connect $target
 $packages = Get-Content (Join-Path $PSScriptRoot '..\docs\disabled-packages.txt') |
-    Where-Object { $_ -and -not $_.StartsWith('#') }
+    Where-Object { $_ -match '^[A-Za-z0-9_.]+$' }
 foreach ($p in $packages) {
     & adb -s $target shell pm enable $p     # one pm command per shell call
 }
