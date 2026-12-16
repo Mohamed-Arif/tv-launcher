@@ -73,6 +73,11 @@ Then reboot the TV and turn USB and network debugging off.
 - Don't commit device backups. `getprop` and settings dumps contain the serial number, Android ID and MAC address,
   and a screenshot can show an IP address or Wi-Fi name. `.gitignore` excludes `backup/` and `shots/`.
 
+## Claude Code skill
+
+`skills/android-tv-launcher-setup/` is a [Claude Code](https://claude.com/claude-code) skill that captures the whole procedure:
+connect, back up, debloat, build the APK in the cloud, make the launcher Home, theme it, reorder the grid, test a reboot, close ADB.
+It also lists the traps found along the way. To use it, copy that folder to `~/.claude/skills/`. It contains no device identifiers.
 ## Credits
 
 The launcher and tools: [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv), MIT. This repo only adds the
