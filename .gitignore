@@ -1,0 +1,9 @@
+backup/
+shots/
+*.apk
+*.jks
+*.keystore
+tools/adbkey/
+build/
+.gradle/
+local.properties

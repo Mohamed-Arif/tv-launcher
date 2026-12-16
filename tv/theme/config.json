@@ -1,0 +1,24 @@
+{
+  "dock_apps": [
+    "com.netflix.ninja",
+    "com.amazon.amazonvideo.livingroom",
+    "com.google.android.youtube.tv",
+    "in.startv.hotstar",
+    "com.graymatrix.did",
+    "com.spotify.tv.android"
+  ],
+  "columns": 6,
+  "ambient_glow": false,
+  "app_glow": false,
+  "sky_intensity": 0,
+  "dock_glass": true,
+  "wallpaper_dim": 30,
+  "header_white": true,
+  "app_library": true,
+  "reorder_button": true,
+  "hidden_apps": ["com.mediatek.wwtv.tvcenter", "com.mitv.gallery", "com.smartdevice.dailyshortcut"]
+}
+
+
+
+
